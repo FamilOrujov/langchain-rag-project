@@ -51,7 +51,7 @@
 
 ### The Problem
 
-Large Language Models are incredibly powerful, but they have a fundamental limitation: they only know what they were trained on. When you need an AI assistant that understands your specific company documents, product specifications, employee information, or business contracts, a vanilla LLM simply cannot help. It will either hallucinate information or admit it does not know
+Large Language Models are incredibly powerful, but they have a fundamental limitation: they only know what they were trained on. When you need an AI assistant that understands your specific company documents, product specifications, employee information, or business contracts, a vanilla LLM simply cannot help. It will either hallucinate information or admit it does not know.
 
 ### The Solution
 
