@@ -55,7 +55,7 @@ Large Language Models are incredibly powerful, but they have a fundamental limit
 
 ### The Solution
 
-Retrieval Augmented Generation solves this by giving the LLM access to external knowledge at inference time. Instead of trying to fine tune the model on your data, which is expensive and requires retraining whenever documents change, RAG retrieves relevant document chunks based on semantic similarity to the user query and injects them into the prompt as context. The LLM then generates responses grounded in your actual documents
+Retrieval Augmented Generation solves this by giving the LLM access to external knowledge at inference time. Instead of trying to fine tune the model on your data, which is expensive and requires retraining whenever documents change, RAG retrieves relevant document chunks based on semantic similarity to the user query and injects them into the prompt as context. The LLM then generates responses grounded in your actual documents.
 
 ### Why I Built This
 
