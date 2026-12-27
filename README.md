@@ -59,7 +59,7 @@ Retrieval Augmented Generation solves this by giving the LLM access to external 
 
 ### Why I Built This
 
-I built this project because most RAG implementations I encountered were either too simplistic or too abstracted. Real systems need to handle document ingestion pipelines, vector database management, prompt engineering, conversation history, and user interfaces. I built each component from scratch using LangChain as the orchestration layer, giving me full control over retrieval parameters, chunking strategies, and prompt construction
+I built this project because most RAG implementations I encountered were either too simplistic or too abstracted. Real systems need to handle document ingestion pipelines, vector database management, prompt engineering, conversation history, and user interfaces. I built each component from scratch using LangChain as the orchestration layer, giving me full control over retrieval parameters, chunking strategies, and prompt construction.
 
 The fictional company Innovatech Solutions serves as a realistic test case with 31 markdown documents covering company information, product specifications, employee profiles, and business contracts. This synthetic dataset provides enough variety to validate the system across different document types and query patterns.
 
