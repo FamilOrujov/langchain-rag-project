@@ -1,6 +1,6 @@
 <div align="center">
 
-# LangChain RAG Project.
+# LangChain RAG Project
 
 ### Retrieval Augmented Generation System for Enterprise Knowledge Management
 
